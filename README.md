@@ -1,16 +1,33 @@
-# tp_flutter_clicker
+# TP Flutter – Energy Clicker
 
-A new Flutter project.
+## Description
+Energy Clicker est une application Flutter de type *clicker* développée dans le cadre d’un TP.
+Le joueur produit des canettes d’énergie en cliquant, peut améliorer la valeur du clic et acheter
+des frigos automatiques générant des points de manière périodique.
 
-## Getting Started
+## Fonctionnalités
+- Page Options :
+  - Choix de l’identifiant joueur
+  - Affichage des statistiques principales
+- Page Jeu :
+  - Incrémentation manuelle du score
+  - Amélioration de la valeur du clic
+  - Achat de frigos automatiques
+  - Production automatique toutes les 5 secondes
+  - Réinitialisation de la partie
+- Partage de l’état entre les pages via Provider
 
-This project is a starting point for a Flutter application.
+## Architecture
+- `lib/pages/` : écrans de l’application
+- `lib/providers/` : gestion de l’état global avec ChangeNotifier
+- Navigation par routes nommées
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies
+- Flutter
+- Dart
+- Provider
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Lancement
+```bash
+flutter pub get
+flutter run
